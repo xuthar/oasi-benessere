@@ -8,7 +8,7 @@ Pubblicabile con GitHub Pages dalla radice del branch principale (Settings → P
 
 ## Dati personali
 
-**Non inserire mai dati sanitari nel repository.** L'app non contiene un profilo personale: il diario si inizializza nel browser, con una frase segreta. Lo schema farmaci può essere importato da un file JSON locale e rimane inattivo fino alla verifica della prescrizione. Le informazioni sono cifrate con AES-GCM e PBKDF2-SHA-256 (600.000 iterazioni) in IndexedDB. I backup sono cifrati; CSV e copie dei referti scaricati non lo sono. I dati non sono sincronizzati tra dispositivi. GitHub Pages condivide l'origine tra repository dello stesso account: usa un dispositivo fidato e blocca il diario dopo l'uso; una pubblicazione su dominio isolato o uso offline è preferibile per dati particolarmente riservati. Non esiste recupero della frase segreta.
+**Non inserire mai dati sanitari nel repository.** L'app mostra uno schema farmaci riportato anonimizzato e non verificato, senza collegarlo a una persona. Non è una prescrizione. Lo schema può essere copiato nel diario o importato da un file JSON locale; le voci rimangono inattive fino alla verifica della prescrizione. Il diario personale si inizializza nel browser con una frase segreta. Le informazioni sono cifrate con AES-GCM e PBKDF2-SHA-256 (600.000 iterazioni) in IndexedDB. I backup sono cifrati; CSV e copie dei referti scaricati non lo sono. I dati non sono sincronizzati tra dispositivi. GitHub Pages condivide l'origine tra repository dello stesso account: usa un dispositivo fidato e blocca il diario dopo l'uso; una pubblicazione su dominio isolato o uso offline è preferibile per dati particolarmente riservati. Non esiste recupero della frase segreta.
 
 ## Limiti
 
