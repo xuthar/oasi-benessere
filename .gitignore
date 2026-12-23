@@ -1,0 +1,7 @@
+# Non pubblicare mai dati sanitari, schemi personali o backup
+*PRIVATO*
+*privato*
+*.csv
+*backup*.json
+*Backup*.json
+*refert*
